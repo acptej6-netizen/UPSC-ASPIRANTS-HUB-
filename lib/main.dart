@@ -97,7 +97,7 @@ class _HubHomeState extends State<HubHome> {
         Padding(
           padding: const EdgeInsets.all(16),
           child: Text(
-            '$subject notes and PDFs will be added here.',
+            '$UPSC Notes: Indian Polity, History, Geography, Economy, Environment and Science.',
           ),
         ),
       ],
