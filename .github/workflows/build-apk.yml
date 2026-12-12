@@ -21,7 +21,7 @@ jobs:
           channel: stable
 
       - name: Create Android Project
-        run: flutter create --platforms=android .
+        run: flutter create --project-name upsc_aspirants_hub --platforms=android .
 
       - name: Install Dependencies
         run: flutter pub get
